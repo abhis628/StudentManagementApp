@@ -1,0 +1,89 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(135deg,#4facfe,#00f2fe);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.container{
+    background: white;
+    width: 90%;
+    max-width: 1000px;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    animation: fade 0.5s ease;
+
+}
+h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+form{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+}
+form button{
+    grid-column: span 3;
+    padding: 12px;
+    border: none;
+    background: #4facfe;
+    color: white;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+form button:hover{
+    background: #007bff;
+    transform: scale(1.03);
+}
+table{
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+th,td{
+    padding: 8px;
+    border-radius: 5px;
+    justify-content: space-between;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+
+}
+th{
+    background: #4facfe;
+    color: white;
+}
+.action-btn{
+    padding: 5px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 2px;
+}
+.edit{
+    background: #f1c40f;
+    color: black;
+}
+.delete{
+    background: #e74c3c;
+    color: white;
+}
+.action-btn:hover{
+    transform: scale(1.1);
+}
+@keyframes fade{
+    from{opacity: 0; transform: translateY(20px);}
+    to{opacity: 1; transform: translateY(0);}
+}
